@@ -86,6 +86,8 @@
     </p>
     
     <div class="color-operate">
+      <router-link class="quizEntry" to="/push">推襯</router-link>
+      &nbsp;
       <router-link class="quizEntry" to="/quiz">識色</router-link>
       &nbsp;
       <div class="tooltip">
