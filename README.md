@@ -28,6 +28,21 @@
 8. [中国传统色 豆瓣](https://book.douban.com/subject/35166650/)
 9. [中国传统色作者郭浩：参透中国古人的“好色”之谜丨中国风格·风格人物 ](https://www.sohu.com/a/545904826_467279)
 
+## 本地运行
+
+```bash
+npm install
+npm run serve
+```
+
+浏览器打开终端提示的本地地址（默认 `http://localhost:8080`）。
+
+## 識色挑战
+
+首页右下角点 **識色**，或直接访问 `/quiz`。
+
+玩法：展示色块，从 4 个传统色名中选正确的一个；共 10 题计分。答对/答错后会展示色库里已有的诗句与出处（缺字段则跳过，不编造）。
+
 ## 预览
 ![](https://fastly.jsdelivr.net/gh/daodaolee/photobed@main/img/16630025862301663002585872.png)
 
