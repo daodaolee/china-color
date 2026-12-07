@@ -2,7 +2,6 @@ import Vue from 'vue'
 import VueRouter from 'vue-router'
 import Home from '../views/Home.vue'
 import Quiz from '../views/Quiz.vue'
-import Push from '../views/Push.vue'
 
 Vue.use(VueRouter)
 
@@ -16,11 +15,6 @@ const routes = [
     path: '/quiz',
     name: 'Quiz',
     component: Quiz
-  },
-  {
-    path: '/push',
-    name: 'Push',
-    component: Push
   }
 ]
 
