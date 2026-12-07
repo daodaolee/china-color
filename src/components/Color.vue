@@ -86,6 +86,8 @@
     </p>
     
     <div class="color-operate">
+      <router-link class="quizEntry" to="/quiz">識色</router-link>
+      &nbsp;
       <div class="tooltip">
         <div class="tooltip-item">
           <p v-clipboard:copy="colorObj.hex" v-clipboard:success="copyHandle">HEX</p>
@@ -421,7 +423,25 @@ export default {
     bottom: 0.5em;
     right: 0.5em;
     display: flex;
+    align-items: center;
     cursor: pointer;
+
+    .quizEntry {
+      font-family: inherit;
+      color: inherit;
+      text-decoration: none;
+      letter-spacing: 0.2em;
+      padding: 3px 8px;
+      border: 1px solid currentColor;
+      border-radius: 4px;
+      font-size: 0.75em;
+      opacity: 0.9;
+
+      &:hover {
+        opacity: 1;
+        background: rgba(0, 0, 0, 0.12);
+      }
+    }
 
     .tooltip {
       position: relative;
