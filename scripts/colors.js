@@ -23,11 +23,13 @@ const contrast = (a, b) => {
   return (hi + 0.05) / (lo + 0.05)
 }
 
+// 已有的 fontColor 保留；白字对比度低于 2:1 且未标注时才补深色字
+const MIN_WHITE_CONTRAST = 2
+
 const derive = color => {
   const hex = toHex(color)
   const next = { ...color, hex }
-  delete next.fontColor
-  if (contrast(hex, DARK) > contrast(hex, WHITE)) {
+  if (!next.fontColor && contrast(hex, WHITE) < MIN_WHITE_CONTRAST) {
     next.fontColor = DARK
   }
   return next
