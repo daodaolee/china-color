@@ -7,7 +7,10 @@
   },
   "scripts": {
     "serve": "vue-cli-service serve",
+    "prebuild": "npm run colors:check",
     "build": "vue-cli-service build",
+    "colors:sync": "node scripts/colors.js",
+    "colors:check": "node scripts/colors.js --check",
     "prepare": "husky install",
     "lint": "eslint . --ext .vue,.js,.ts,.jsx,.tsx --fix"
   },
